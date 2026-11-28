@@ -1,6 +1,8 @@
 <img src="softwaregx_breit.png" alt="SoftwareGX" width="420">
 
-Software für den deutschen Mittelstand: lokal, nachvollziehbar, ohne Raten.
+*as it should be*
+
+Software für den deutschen Mittelstand: lokal und nachvollziehbar.
 
 ## TableGX
 
