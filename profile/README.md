@@ -1,4 +1,4 @@
-# SoftwareGX
+<img src="softwaregx_breit.png" alt="SoftwareGX" width="420">
 
 Software für den deutschen Mittelstand: lokal, nachvollziehbar, ohne Raten.
 
