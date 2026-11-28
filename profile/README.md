@@ -1,8 +1,12 @@
-<img src="softwaregx_breit.png" alt="SoftwareGX" width="420">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="softwaregx_breit_dunkel.png">
+  <img src="softwaregx_breit_hell.png" alt="SoftwareGX" width="420">
+</picture>
 
-*as it should be*
+**Software, as it should be.**
 
-Software für den deutschen Mittelstand: lokal und nachvollziehbar.
+Sie richtet sich nach der Arbeit – nicht die Arbeit nach ihr.
+Für den deutschen Mittelstand: lokal und nachvollziehbar.
 
 ## TableGX
 
@@ -23,5 +27,6 @@ Gegründet und entwickelt von [Leon Gajtner](https://github.com/wac0ku).
 
 ---
 
-<sub>🇬🇧 SoftwareGX builds local, auditable software for German mid-sized companies.
+<sub>🇬🇧 SoftwareGX builds software as it should be: it fits the way you work, not the other way round.
+Local and auditable, for German mid-sized companies.
 Its first product, TableGX, ends spreadsheet chaos. → [tablegx.com](https://tablegx.com)</sub>
