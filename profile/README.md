@@ -19,7 +19,7 @@ den eigenen Tabellen, mit der genauen Fundstelle. Ist ein Begriff mehrdeutig, fr
 
 - Läuft vollständig im eigenen Firmennetz
 - Jede Änderung mit Person, Zeitpunkt und Prüfsumme
-- Liest Datum, Betrag und Währung nach festen Normen, statt zu raten
+- Liest Datum, Betrag und Währung nach festen Normen, jeder Wert nachvollziehbar bis zur Quelle
 
 **→ [tablegx.com](https://tablegx.com)** · [contact@tablegx.com](mailto:contact@tablegx.com)
 
